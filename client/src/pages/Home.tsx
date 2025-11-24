@@ -301,7 +301,7 @@ export default function Home() {
       {/* Footer */}
       <footer className="bg-card border-t border-border py-8">
         <div className="container">
-          <div className="flex flex-col md:flex-row justify-between items-center gap-4">
+          <div className="flex flex-col md:flex-row justify-center items-center gap-4">
             <p className="text-muted-foreground text-sm">
               © 2024 Dooba Tasty Blends. All rights reserved.
             </p>
